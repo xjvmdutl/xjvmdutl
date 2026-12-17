@@ -45,3 +45,4 @@ npx freeweave plan                # where it goes, and why
 | Project | What it does | Stack |
 |---|---|---|
 | [freeweave](https://github.com/xjvmdutl/freeweave) | Multi-cloud free-tier stack CLI with terms enforced in code | TypeScript |
+| [Trudy](https://trudy.co.kr) | Travel-mate matching service: trips, schedules, group chat and settlement in one app (web, iOS, Android) | Spring Boot, React, Capacitor |
