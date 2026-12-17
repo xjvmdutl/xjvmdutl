@@ -46,3 +46,4 @@ npx freeweave plan                # where it goes, and why
 |---|---|---|
 | [freeweave](https://github.com/xjvmdutl/freeweave) | Multi-cloud free-tier stack CLI with terms enforced in code | TypeScript |
 | [Trudy](https://trudy.co.kr) | Travel-mate matching service: trips, schedules, group chat and settlement in one app (web, iOS, Android) | Spring Boot, React, Capacitor |
+| [Tarot Bloom](https://taro-application.vercel.app) | Tarot reading app with saved readings, streaks and a community board. Runs on free plans, deployed with FreeWeave | Spring Boot, React, Postgres |
